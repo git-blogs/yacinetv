@@ -16,7 +16,6 @@
 
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
-<link rel="canonical" href="https://yacentv.com/">
 
 <!-- Organization + Website + Article Schema -->
 <script type="application/ld+json">
@@ -25,34 +24,32 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://yacentv.com/#organization",
-      "name": "Yacine TV",
-      "url": "https://yacentv.com/"
+      "@id": "#organization",
+      "name": "Yacine TV"
     },
     {
       "@type": "WebSite",
-      "@id": "https://yacentv.com/#website",
-      "url": "https://yacentv.com/",
+      "@id": "#website",
       "name": "Yacine TV",
       "publisher": {
-        "@id": "https://yacentv.com/#organization"
+        "@id": "#organization"
       },
       "inLanguage": "ar"
     },
     {
       "@type": "Article",
-      "@id": "https://yacentv.com/#article",
+      "@id": "#article",
       "headline": "تحميل ياسين تيفي APK – مشاهدة القنوات التلفزيونية والمباريات المباشرة",
       "description": "دليل شامل حول تطبيق ياسين تيفي APK، مميزاته، مشاهدة القنوات والمباريات، التوافق مع الأندرويد والآيفون والكمبيوتر والتلفاز الذكي.",
       "author": {
-        "@id": "https://yacentv.com/#organization"
+        "@id": "#organization"
       },
       "publisher": {
-        "@id": "https://yacentv.com/#organization"
+        "@id": "#organization"
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://yacentv.com/"
+        "@id": "#page"
       },
       "inLanguage": "ar"
     }
@@ -61,185 +58,105 @@
 </script>
 
 <style>
-.yacine-article {
-    direction: rtl;
-    text-align: right;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #252525;
-    background: #ffffff;
-    max-width: 900px;
-    width: 100%;
-    margin: 0 auto;
-    padding: 20px;
-    line-height: 1.9;
-    font-size: 17px;
-    overflow-wrap: break-word;
-    box-sizing: border-box;
+:root{
+  --yt-red:#A80301;--yt-red-bright:#d82925;--yt-red-soft:#fff1f0;
+  --yt-ink:#20232b;--yt-muted:#626875;--yt-line:#e8e9ed;
+  --yt-paper:#fff;--yt-panel:#f7f8fa;--yt-shadow:0 12px 35px rgba(28,30,38,.07);
 }
-
-.yacine-article * {
-    box-sizing: border-box;
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+.yacine-article{
+  direction:rtl;text-align:right;font-family:Arial,Helvetica,sans-serif;
+  color:var(--yt-ink);background:var(--yt-paper);max-width:920px;width:100%;
+  margin:24px auto;padding:clamp(14px,3.2vw,32px);line-height:1.95;
+  font-size:17px;overflow-wrap:anywhere;box-sizing:border-box;
 }
-
-.yacine-header {
-    text-align: center;
-    margin-bottom: 30px;
-    padding: 25px 15px;
-    background: #f8f8f8;
-    border-radius: 14px;
+.yacine-article *{box-sizing:border-box}
+.yacine-header{
+  position:relative;isolation:isolate;overflow:hidden;text-align:center;margin:0 0 30px;
+  padding:clamp(30px,6vw,58px) clamp(16px,4vw,36px);border-radius:24px;
+  background:radial-gradient(ellipse at 8% 15%,rgba(255,255,255,.13),transparent 34%),
+  radial-gradient(ellipse at 95% 95%,rgba(255,70,65,.24),transparent 40%),
+  linear-gradient(135deg,#190d10 0%,#351014 48%,#790d0b 100%);
+  box-shadow:0 18px 42px rgba(88,7,7,.17);
 }
-
-.yacine-header h1 {
-    font-size: 30px;
-    color: #A80301;
-    line-height: 1.6;
-    margin: 0;
-    font-weight: 700;
+.yacine-header:before{
+  content:"";position:absolute;z-index:-1;width:210px;height:210px;
+  border:1px solid rgba(255,255,255,.09);border-radius:50%;top:-95px;left:-65px;
+  box-shadow:0 0 0 25px rgba(255,255,255,.025),0 0 0 50px rgba(255,255,255,.02);
 }
-
-.yacine-article h2 {
-    color: #A80301;
-    font-size: 25px;
-    line-height: 1.6;
-    margin: 35px 0 15px;
-    padding-right: 12px;
-    border-right: 4px solid #A80301;
+.yacine-header:after{
+  content:"";position:absolute;z-index:-1;height:4px;bottom:0;right:12%;left:12%;
+  background:linear-gradient(90deg,transparent,#ff7772,transparent);
 }
-
-.yacine-article h3 {
-    color: #333333;
-    font-size: 21px;
-    margin: 25px 0 12px;
-    line-height: 1.6;
+.yacine-header h1{
+  max-width:780px;margin:0 auto;color:#fff;font-size:clamp(25px,4.5vw,38px);
+  line-height:1.65;font-weight:800;letter-spacing:-.3px;text-wrap:balance;
 }
-
-.yacine-article p {
-    margin: 0 0 18px;
+.yacine-article h2{
+  position:relative;color:var(--yt-red);font-size:clamp(21px,3vw,26px);
+  line-height:1.65;margin:38px 0 17px;padding:4px 16px 4px 0;border-right:4px solid var(--yt-red);
 }
-
-.yacine-toc {
-    background: #f8f8f8;
-    border: 1px solid #eeeeee;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 25px 0;
+.yacine-article h3{color:#292d35;font-size:clamp(18px,2.5vw,21px);margin:26px 0 12px;line-height:1.65}
+.yacine-article p{margin:0 0 18px}
+.yacine-article p:last-child{margin-bottom:0}
+.yacine-article ul,.yacine-article ol{padding-right:25px;margin:0 0 22px}
+.yacine-article li{margin-bottom:10px;padding-right:3px}
+.yacine-article li::marker{color:var(--yt-red)}
+.yacine-toc{
+  background:linear-gradient(145deg,#fff8f7,#f8f9fb);border:1px solid #f0dedd;
+  border-radius:18px;padding:clamp(18px,3vw,26px);margin:28px 0;box-shadow:var(--yt-shadow);
 }
-
-.yacine-toc h2 {
-    font-size: 22px;
-    margin: 0 0 15px;
-    border: none;
-    padding: 0;
+.yacine-toc h2{margin:0 0 15px;border:0;padding:0;font-size:22px;color:#2a2d34}
+.yacine-toc h2:before{
+  content:"";display:inline-block;width:8px;height:8px;background:var(--yt-red);
+  border-radius:50%;margin-left:10px;vertical-align:middle;box-shadow:0 0 0 5px rgba(168,3,1,.09);
 }
-
-.yacine-toc ul {
-    padding-right: 20px;
-    margin: 0;
+.yacine-toc ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;padding:0;margin:0;list-style:none}
+.yacine-toc li{margin:0}
+.yacine-toc a{
+  display:block;padding:10px 13px;border-radius:10px;background:#fff;border:1px solid #eee5e5;
+  color:#5b2525;text-decoration:none;font-size:15px;transition:background .2s,border-color .2s,color .2s,transform .2s;
 }
-
-.yacine-toc li {
-    margin-bottom: 8px;
+.yacine-toc a:hover{color:var(--yt-red);background:#fff0ef;border-color:#e7b9b7;transform:translateX(-2px)}
+.yacine-faq{margin-top:35px}
+.yacine-faq details{
+  background:#fff;border:1px solid var(--yt-line);border-radius:13px;padding:16px 18px;
+  margin-bottom:12px;box-shadow:0 4px 14px rgba(25,27,34,.025);transition:border-color .2s,background .2s;
 }
-
-.yacine-toc a {
-    color: #A80301;
-    text-decoration: none;
+.yacine-faq details[open]{background:#fffafa;border-color:#e8c4c2}
+.yacine-faq summary{
+  position:relative;color:var(--yt-red);font-size:17px;font-weight:700;cursor:pointer;
+  line-height:1.8;list-style:none;padding-left:28px;
 }
-
-.yacine-toc a:hover {
-    color: #700000;
-    text-decoration: underline;
+.yacine-faq summary::-webkit-details-marker{display:none}
+.yacine-faq summary:after{
+  content:"+";position:absolute;left:0;top:0;display:grid;place-items:center;
+  width:25px;height:25px;border-radius:7px;background:var(--yt-red-soft);color:var(--yt-red);font-size:20px;line-height:1;
 }
-
-.yacine-article ul,
-.yacine-article ol {
-    padding-right: 25px;
-    margin-bottom: 20px;
+.yacine-faq details[open] summary:after{content:"−"}
+.yacine-faq details p{margin:12px 0 0;color:var(--yt-muted)}
+.yacine-conclusion{
+  background:linear-gradient(135deg,#fff6f5,#fff 75%);border:1px solid #f0d6d4;
+  border-radius:17px;padding:clamp(18px,3vw,26px);margin-top:32px;
 }
-
-.yacine-article li {
-    margin-bottom: 10px;
+.yacine-conclusion h2{margin-top:0}
+.yacine-article a:focus-visible,.yacine-article summary:focus-visible{outline:3px solid #efaaa7;outline-offset:3px;border-radius:5px}
+@media(max-width:768px){
+  .yacine-article{padding:14px;margin:12px auto;font-size:16px}
+  .yacine-header{padding:28px 16px;border-radius:18px}
+  .yacine-article h2{margin-top:29px}
 }
-
-.yacine-faq {
-    margin-top: 35px;
+@media(max-width:520px){
+  .yacine-article{padding:10px;font-size:15.5px;line-height:1.9}
+  .yacine-header h1{font-size:23px;line-height:1.65}
+  .yacine-article h2{font-size:20px}
+  .yacine-article h3{font-size:18px}
+  .yacine-toc{padding:15px}
+  .yacine-toc ul{grid-template-columns:1fr;gap:7px}
+  .yacine-toc a{padding:9px 11px}
+  .yacine-faq details{padding:14px}
 }
-
-.yacine-faq details {
-    background: #f8f8f8;
-    border: 1px solid #eeeeee;
-    border-radius: 10px;
-    padding: 15px 18px;
-    margin-bottom: 12px;
-}
-
-.yacine-faq summary {
-    color: #A80301;
-    font-size: 18px;
-    font-weight: 700;
-    cursor: pointer;
-    line-height: 1.7;
-}
-
-.yacine-faq details p {
-    margin: 12px 0 0;
-}
-
-.yacine-conclusion {
-    background: #fff8f8;
-    border: 1px solid #f0dddd;
-    border-radius: 12px;
-    padding: 20px;
-    margin-top: 30px;
-}
-
-@media (max-width: 768px) {
-    .yacine-article {
-        padding: 15px;
-        font-size: 16px;
-    }
-
-    .yacine-header {
-        padding: 20px 12px;
-    }
-
-    .yacine-header h1 {
-        font-size: 24px;
-    }
-
-    .yacine-article h2 {
-        font-size: 22px;
-        margin-top: 28px;
-    }
-
-    .yacine-article h3 {
-        font-size: 19px;
-    }
-}
-
-@media (max-width: 480px) {
-    .yacine-article {
-        padding: 12px;
-        font-size: 15px;
-        line-height: 1.85;
-    }
-
-    .yacine-header h1 {
-        font-size: 22px;
-    }
-
-    .yacine-article h2 {
-        font-size: 20px;
-    }
-
-    .yacine-article h3 {
-        font-size: 18px;
-    }
-
-    .yacine-toc {
-        padding: 15px;
-    }
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 
